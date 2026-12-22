@@ -2,7 +2,7 @@
 
 Doom (Shareware, Episode 1) läuft hier direkt auf einem TomTom GO 700, einem älteren Navigationsgerät. Gespielt wird mit der TomTom-Fernbedienung oder teilweise per Touch, gestartet über ein eigenes Symbol im TomTom-Menü. Die Navigation bleibt erhalten und läuft nach dem Spiel weiter.
 
-*English: A port of shareware Doom to the TomTom GO 700 sat nav (ARM920T, Linux 2.6.13), based on doomgeneric. It needs no toolchain beyond clang and Python 3, and starts from the TomTom menu. Copy the contents of `tomtom/` to the root of the device's USB drive. The in-game text is English, this documentation is German.*
+*English: A port of shareware Doom to the TomTom GO 700 sat nav (ARM920T, Linux 2.6.13), based on doomgeneric. It starts from the TomTom menu. To write your own apps, see [TomTom_GO700_App](https://github.com/AntonPower/TomTom_GO700_App). Copy the contents of `tomtom/` to the root of the device's USB drive. The in-game text is English, this documentation is German.*
 
 ![Titelbild, Spiel, Menü, Karte, Optionen und Menü nach dem Tod](docs/screenshots.png)
 
@@ -60,16 +60,9 @@ Kabel abziehen, TomTom starten, auf die Karte tippen und im Menü „DoomTom“ 
 
 **Touch:** Der kleine Knopf oben rechts öffnet das Menü. Dort lassen sich die Einträge direkt antippen; gewählt wird beim Loslassen, ein Tipp daneben geht zurück. Drei Sekunden auf den Bildschirm drücken beendet das Spiel sofort. Nach 15 Minuten ohne Eingabe beendet es sich selbst.
 
-## Selbst bauen
+## Eigene Apps für den TomTom
 
-Nötig sind nur `clang` (unter macOS die Xcode-Befehlszeilenwerkzeuge) und `python3`. Entwickelt unter macOS.
-
-```
-./build.sh     # baut das Programm nach tomtom/doom/doom
-./test.sh      # spielt alle Szenarien aus tests/ im Simulator durch
-```
-
-Einen ARM-Linker und eine C-Bibliothek braucht es nicht: `tools/link.py` und `src/libc.c` ersetzen beides. `tools/armtest.c` ist ein kleiner ARM-Simulator, der die Geräte des TomTom nachbildet und Bildschirmfotos nach `build/bilder/` schreibt.
+Wer selbst Programme für den TomTom GO 700 schreiben möchte, findet die Grundlagen im Repository [TomTom_GO700_App](https://github.com/AntonPower/TomTom_GO700_App): ein Testprogramm als Ausgangspunkt, die Schnittstellen des Geräts, den Eintrag im TomTom-Menü und einen Simulator zum Testen. DoomTom baut darauf auf.
 
 ## Aufbau
 
@@ -94,8 +87,6 @@ Einen ARM-Linker und eine C-Bibliothek braucht es nicht: `tools/link.py` und `sr
 **Protokoll:** `doom/doom.log` auf dem TomTom enthält Bildrate, Speicher, Fehler und die ersten 60 Tastendrücke mit ihrer Dauer. Spielstände liegen in `doom/doomsav*.dsg`.
 
 **Prüfung:** Demo 3 aus der WAD-Datei endet nach allen Änderungen im selben Spielzustand wie mit dem unveränderten Quellcode.
-
-Die Grundlage für eigene Programme auf dem GO 700, mit Beschreibung aller Geräteschnittstellen, liegt in [TomTom_GO700_App](https://github.com/AntonPower/TomTom_GO700_App).
 
 ## Herkunft und Lizenz
 
