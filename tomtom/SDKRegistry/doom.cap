@@ -1,0 +1,7 @@
+Version|100|
+AppName|doom|
+AppPath|/mnt/sdcard/doom/|
+AppIconFile||
+AppMainTitle|DoomTom|
+AppPort||
+COMMAND|CMD|start|doom.bmp|DoomTom|

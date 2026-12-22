@@ -1,0 +1,7 @@
+0 watchdog
+3000 key 10
+3500 key 10
+3900 key 10
+4300 key 10
+8000 absturz
+30000 ende

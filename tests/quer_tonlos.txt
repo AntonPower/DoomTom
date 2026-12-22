@@ -1,0 +1,13 @@
+0 tonlos
+0 quer
+3000 key 10
+3500 key 10
+3900 key 10
+4300 key 10
+8000 shot quer
+9000 touch 1 100 100
+9100 touch 0 100 100
+9600 shot tipp
+12000 touch 1 100 100
+16000 touch 0 0 0
+30000 ende

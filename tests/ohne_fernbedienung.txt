@@ -1,0 +1,8 @@
+0 ohnefb
+1500 shot titel
+3000 touch 1 100 100
+3100 touch 0 100 100
+3600 shot tipp
+5000 touch 1 100 100
+9000 touch 0 0 0
+30000 ende

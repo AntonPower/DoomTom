@@ -1,0 +1,49 @@
+0 ohnefb
+2000 touch 1 100 100
+2090 touch 0 0 0
+3000 touch 1 130 86
+3090 touch 0 0 0
+3500 touch 1 100 86
+3590 touch 0 0 0
+4000 touch 1 100 100
+4090 touch 0 0 0
+7500 shot spiel
+7700 touch 1 100 100
+7790 touch 0 0 0
+8200 shot daneben
+8500 touch 1 300 20
+8590 touch 0 0 0
+9100 shot menue
+9400 touch 1 130 142
+9490 touch 0 0 0
+10000 touch 1 150 78
+10090 touch 0 0 0
+10500 shot name
+10700 touch 1 150 78
+10790 touch 0 0 0
+11500 touch 1 280 40
+11590 touch 0 0 0
+12100 touch 1 130 105
+12190 touch 0 0 0
+12600 shot optionen
+13000 touch 1 200 230
+13090 touch 0 0 0
+13500 touch 1 290 105
+13590 touch 0 0 0
+14000 shot zurueck
+14500 touch 1 310 10
+14590 touch 0 0 0
+15100 touch 1 150 182
+15700 touch 0 0 0
+15500 shot druecken
+16200 shot frage
+16500 touch 1 220 172
+16590 touch 0 0 0
+17000 shot nein
+17300 touch 1 300 20
+17390 touch 0 0 0
+17900 touch 1 150 182
+17990 touch 0 0 0
+18500 touch 1 100 172
+18590 touch 0 0 0
+30000 ende

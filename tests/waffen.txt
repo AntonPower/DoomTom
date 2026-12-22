@@ -1,0 +1,18 @@
+3000 key 10
+3500 key 10
+3900 key 10
+4300 key 10
+7500 key 9
+8300 shot faust
+9000 key 9
+9800 shot pistole
+10000 hold 1 1200
+12000 shot seitwaerts
+12100 hold 6 1200
+14000 key 3
+14400 key 8
+15000 shot halt
+15300 key 8
+16000 shot rueckwaerts
+16100 key 3
+30000 ende
